@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BINZX STORE - Join Grup</title>
+<style>
+  body{
+    margin:0;
+    font-family:'Segoe UI',Arial,sans-serif;
+    background:#0f172a;
+    color:#e2e8f0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    text-align:center;
+    padding:20px;
+  }
+  .box{
+    background:#1e293b;
+    padding:40px 30px;
+    border-radius:16px;
+    border:1px solid #334155;
+    max-width:400px;
+    width:100%;
+  }
+  .logo{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    border:3px solid #fbbf24;
+    margin-bottom:20px;
+    object-fit:cover;
+  }
+  h2{color:#fbbf24;margin-bottom:10px}
+  h3{color:#fbbf24;margin-bottom:8px;font-size:1.1rem}
+  p{color:#cbd5e1;line-height:1.6}
+  .warning{
+    background:#dc2626;
+    color:#fff;
+    padding:10px 15px;
+    border-radius:8px;
+    margin:15px 0;
+    font-size:0.9rem;
+    font-weight:600;
+  }
+  .btn{
+    display:block;
+    margin:10px auto;
+    padding:12px 24px;
+    background:#22c55e;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.2s;
+    max-width:280px;
+    cursor:pointer;
+    border:none;
+  }
+  .btn:hover{background:#16a34a;transform:scale(1.05)}
+  .btn-channel{background:#3b82f6}
+  .btn-channel:hover{background:#2563eb}
+  .btn-dana{background:#0080ff}
+  .btn-dana:hover{background:#0066cc}
+  .payment-box{
+    background:#0f172a;
+    padding:15px;
+    border-radius:10px;
+    border:1px solid #334155;
+    margin:15px 0;
+  }
+  .dana-number{
+    font-size:1.2rem;
+    font-weight:bold;
+    color:#fbbf24;
+    margin:8px 0;
+    letter-spacing:1px;
+  }
+  .admin{
+    margin-top:25px;
+    padding-top:20px;
+    border-top:1px solid #334155;
+    font-size:0.9rem;
+    color:#94a3b8;
+  }
+  .copied{
+    background:#22c55e !important;
+  }
+</style>
+</head>
+<body>
+
+<div class="box">
+  <img src="attachment://34658824110112150" alt="BINZX STORE Logo" class="logo">
+  
+  <h2>Selamat Datang di BINZX STORE</h2>
+  
+  <div class="warning">
+    ⚠️ Hati-hati Penipuan! Admin hanya menggunakan nomor ini: 088274075869
+  </div>
+  
+  <p>Pilih salah satu di bawah untuk bergabung. Ada promo dan info terbaru setiap hari!</p>
+  
+  <a href="https://chat.whatsapp.com/JAbM1JBN936Eg8wEPyjsVw" class="btn">👥 Masuk Grup Chat</a>
+  <a href="https://whatsapp.com/channel/0029Vb8EOan1XqugDuVRY90y" class="btn btn-channel">📢 Masuk Saluran</a>
+  
+  <div class="payment-box">
+    <h3>💳 Pembayaran via DANA</h3>
+    <p>Transfer ke nomor DANA di bawah ini:</p>
+    <div class="dana-number" id="danaNumber">088274075869</div>
+    <button class="btn btn-dana" onclick="copyDana()">📋 Copy Nomor DANA</button>
+    <a href="dana://transfer?phone=6288274075869" class="btn btn-dana">💰 Bayar via App DANA</a>
+  </div>
+  
+  <div class="admin">
+    <p><strong>Butuh Bantuan?</strong></p>
+    <p>Hubungi Admin: <strong>088274075869</strong></p>
+    <p>Chat WhatsApp: <a href="https://wa.me/6288274075869" style="color:#22c55e;">Klik di sini</a></p>
+  </div>
+</div>
+
+<script>
+function copyDana() {
+  const number = "088274075869";
+  navigator.clipboard.writeText(number).then(() => {
+    const btn = event.target;
+    btn.textContent = "✅ Nomor Tersalin!";
+    btn.classList.add("copied");
+    setTimeout(() => {
+      btn.textContent = "📋 Copy Nomor DANA";
+      btn.classList.remove("copied");
+    }, 2000);
+  });
+}
+</script>
+
+</body>
+</html>
